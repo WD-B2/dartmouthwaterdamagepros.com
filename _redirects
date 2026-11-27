@@ -1,0 +1,2 @@
+# No redirects needed. Cloudflare Pages serves directory index files natively.
+# Keep this file empty of rules unless a real legacy path needs a 301.
